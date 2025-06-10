@@ -33,8 +33,6 @@ Previewing, downloading and grabbing corpora is possible as part the basic optio
 
 We will see later that, as part of advanced features, uploading corpora is enabled for Experts, Researchers and Admins profiles. After uploading a corpus, if decided by the user, it can be shared so that all profiles will be able to see it in the Public corpora section.
 
-Additionally, all users except Beginners will be able to download parallel corpora directly from the OPUS API, by selecting a language pair and browsing the available datasets from OPUS. The downloaded datasets will be linked to the user who downloaded them, will be shuffled to a maximum of 2.5 million parallel sentences, and will be automatically shared for all other users to grab. In order to be storage efficient, a dataset will not be downloadable again unless it is deleted by the user or an Admin.
-
 ### Engines
 
 As well as for Data, there is a library of Engines in ProMut, that is, already available machine translation systems that have been trained and shared. Here, Beginners can see Public engines and grab them to make them part of their own engines (Your Engines). They will use them to translate, inspect or compare different machine translation systems. Here also, a lot of interesting information is provided for each engine: language pair, description, trainer, automatic score, etc.
@@ -43,9 +41,6 @@ As well as for Data, there is a library of Engines in ProMut, that is, already a
 
 Of special interest are also the actions allowed: seeing the full training log of an engine, downloading the model, downloading the corpora it was trained with, grab or remove the engine. The training log will keep users busy and excited about the engine details! Begginers ware only allowed to inspect the training log, Experts, Researchers and Admins will be able to Resume the training of an engine.
 
-Additionally, users will be able to download pre-trained models from the OPUS API. The models are preprocessed after downloading and will not have the same folder/file structure as if directly downloaded form OPUS. 
-
-The downloaded OPUS models will be made directly available for all users to grab except Beginners, however as they are not linked to any specific user, only admins will be allowed to delete them. The grabbed models will be available for finetuning, inspecting and translating.
 
 ### Translate
 
@@ -77,23 +72,36 @@ As a final step, users will be able to evaluate the output of machine tranlation
 
 Some advanced features were also developed for Expert, Researcher and Admin users. These allow the usage of storage in the server (Data uploads) and computational power based on expensive GPUs that are needed in order to Train and Finetune an engine. Besides this, Admin is allowed to see and manage users, processes and monitor server usage.
 
-### Data (corpora upload)
+### Data (corpora upload and download)
 
 Besides all the nice features described for Data in the Basic Features section, Experts and Admins have a full section to upload new corpora to the Data libraries, either for their own or to be shared with others. Uploading can be done for up to 2GB of text in various shapes (individual files, one file) or formats (TXT for individual files, TSV and TMX for single ones).
 
 <img alt="ProMut Data section" src="https://github.com/Prompsit/ProMut/raw/master/wiki/data.png" width=600 />
 
+Additionally, all users except Beginners will be able to download parallel corpora directly from the OPUS API, by selecting a language pair and browsing the available datasets from OPUS. The downloaded datasets will be linked to the user who downloaded them, will be shuffled to a maximum of 2.5 million parallel sentences, and will be automatically shared for all other users to grab. In order to be storage efficient, a dataset will not be downloadable again unless it is deleted by the user or an Admin.
+
+### Engines (pretrained engine download)
+
+Users will be able to download pre-trained models from the OPUS API. The models are preprocessed after downloading and will not have the same folder/file structure as if directly downloaded form OPUS. 
+
+The downloaded OPUS models will be made directly available for all users to grab except Beginners, however as they are not linked to any specific user, only admins will be allowed to delete them. The grabbed models will be available for finetuning, inspecting and translating.
+
 ### Train
 
-This feature is an advanced feature for Experts and Admins to be able to train neural machine translation engines using ProMut. Users will need to set up engine details, configuration parameters and select corpora for training a particular system.
+This feature is an advanced feature for Experts, Researchers and Admins to be able to train neural machine translation engines using ProMut. Users will need to set up engine details, configuration parameters and select corpora for training a particular system.
 
 <img alt="ProMut Train section" src="https://github.com/Prompsit/ProMut/raw/master/wiki/train.png" width=600 />
 
-Once launched, the system will let users train for 1 hour (or less if they decide to stop it) and plot a live training log with all settings, parameters and intermediate training results being updated during the training process. Even energy consumption will be computed and shown to users. In the end, the system will produce a training log with all this information, accessible through the Engines section. It will allow the user its inspection, and some other actions as computing metrics on a test corpus or resume the training for one more hour.
+Once launched, the system will let users train and plot a live training log with all settings, parameters and intermediate training results being updated during the training process. Even energy consumption will be computed and shown to users. In the end, the system will produce a training log with all this information, accessible through the Engines section. It will allow the user its inspection, and some other actions as computing metrics on a test corpus or resume the training.
 
 <img alt="ProMut Train console" src="https://github.com/Prompsit/ProMut/raw/master/wiki/console.png" width=600 />
 <img alt="ProMut Train log" src="https://github.com/Prompsit/ProMut/raw/master/wiki/log.png" width=600 />
 
+Training times allowed depend on the user role. Experts will only be allowed to train with a maximum of 500.000 sentences, and for a maximum of 1 hour (each training resume will be of 1 hour as well). Researchers and Admins will have this time increased to a maximum of 10 hours and 2.5 million sentences.
+
+### Finetuning
+
+Users will be able to finetune engines downloaded (and grabbed) from OPUS. This section and subsequent finetuning/training works exactly the same way as the Train section, however only some parameters will be allowed to be configured.
 
 ### Admin
 
