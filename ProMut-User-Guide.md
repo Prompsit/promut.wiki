@@ -3,7 +3,7 @@
 The landing page of ProMut invites people with no technical knowledge of neural machine
 translation to use it and sums up some of the features of the tool, the project it is related to and
 what further supporting materials we recommend. It also has a link to the code on Github,
-acknowledgement to Marian, a link to MultiTraiNMT project website and a Log in button:
+acknowledgement to MarianNMT, a link to MultiTraiNMT project website and a Log in button:
 
 <img alt="ProMut Homepage" src="https://github.com/Prompsit/ProMut/raw/master/wiki/home.png" width=600 />
 
