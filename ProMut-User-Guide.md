@@ -43,9 +43,13 @@ As well as for Data, there is a library of Engines in ProMut, that is, already a
 
 Of special interest are also the actions allowed: seeing the full training log of an engine, downloading the model, downloading the corpora it was trained with, grab or remove the engine. The training log will keep users busy and excited about the engine details! Begginers ware only allowed to inspect the training log, Experts, Researchers and Admins will be able to Resume the training of an engine.
 
+Additionally, users will be able to download pre-trained models from the OPUS API. The models are preprocessed after downloading and will not have the same folder/file structure as if directly downloaded form OPUS. 
+
+The downloaded OPUS models will be made directly available for all users to grab except Beginners, however as they are not linked to any specific user, only admins will be allowed to delete them. The grabbed models will be available for finetuning, inspecting and translating.
+
 ### Translate
 
-With the available engines in the Your engines section, all users will be able to copy and paste a bunch of sentence and translate them using one of those engines. You will get the resulting translation in the text box and be able to make a TMX out of the whole translation, that is, save in a standard format pairs of source and target sentences translated in this section. Documents are also allowed as input and, as ouput, you can get same document format or, again, a TMX.
+With the available engines in the Your engines section, all users will be able to copy and paste a bunch of sentences and translate them using one of those engines. You will get the resulting translation in the text box and be able to make a TMX out of the whole translation, that is, save in a standard format pairs of source and target sentences translated in this section. Documents are also allowed as input and, as ouput, you can get same document format or, again, a TMX.
 
 <img alt="ProMut Translate section" src="https://github.com/Prompsit/ProMut/raw/master/wiki/translate.png" width=600 />
 
@@ -71,7 +75,7 @@ As a final step, users will be able to evaluate the output of machine tranlation
 
 ## Advanced features
 
-Some advanced features were also developed for Expert and Admin users. These allow the usage of storage in the server (Data uploads) and computational power based on expensive GPUs that are needed in order to Train an engine. Besides this, Admin is allowed to see and manage users, processes and monitor server usage.
+Some advanced features were also developed for Expert, Researcher and Admin users. These allow the usage of storage in the server (Data uploads) and computational power based on expensive GPUs that are needed in order to Train and Finetune an engine. Besides this, Admin is allowed to see and manage users, processes and monitor server usage.
 
 ### Data (corpora upload)
 
@@ -95,9 +99,11 @@ Once launched, the system will let users train for 1 hour (or less if they decid
 
 Finally, some options for only Admin profiles have also been implemented. 
 
-The first one allows to manage users in ProMut. Admins are allowed to see some basic information, delete users or change their profile:
+The first one allows to manage users in ProMut. Admins are allowed to see some basic information, delete users or change their profile role:
 
 <img alt="ProMut Admin Users section" src="https://github.com/Prompsit/ProMut/raw/master/wiki/admin_users.png" width=600 />
+
+They can also select multiple users to delete or change their roles at the same time, useful for new classes.
 
 The second option allows to monitor server usage (hard drive, ram, CPU and GPU usage) and
 system processes:
