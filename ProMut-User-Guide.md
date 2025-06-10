@@ -7,19 +7,19 @@ acknowledgement to MarianNMT, a link to MultiTraiNMT project website and a Log i
 
 <img alt="ProMut Homepage" src="https://github.com/Prompsit/ProMut/raw/master/wiki/home.png" width=600 />
 
-Access to ProMut is very simple: only a Google account is required and the user will be in. There are 3 profiles of users: Beginners (default access to all basic features), Experts (access to basic and advanced features without administration rights and Admins (full access to all features). By default, users will access as Beginners and Admins will be able to upgrade them to Experts or Admins. 
+Access to ProMut is very simple: only a Google account is required and the user will be in. There are 4 profiles of users: Beginners (default access to all basic features), Experts (access to basic and advanced features without administration rights), Researchers (same access as Experts but expanded training time and maximum amount of sentences used for training) and Admins (full access to all features). By default, users will access as Beginners and Admins will be able to upgrade them to Experts, Researchers or Admins. 
 
 Once in, depending on the profile, users will have a menu to access all the features that have been developped available for each profile. Under the menu, users will meet Nile, the guide to ProMut, who will introduce users to the different features and further explain some of them if called. User profile and a Sign out button is also on this side of the screen. We show an Admin profile menu with all possible features enabled versus a Beginner profile with some of them restricted:
 
 <img alt="ProMut User menu comparison" src="https://github.com/Prompsit/ProMut/raw/master/wiki/menu.png" width=250 />
 <img alt="ProMut User menu comparison" src="https://github.com/Prompsit/ProMut/raw/master/wiki/menu_admin.png" width=250 />
 
-Experts menu is as the Admin without the Admin section in the menu. From this moment on,
+Experts and Researchers menu is as the Admin without the Admin section in the menu. From this moment on,
 users will be able to start interacting with ProMut.
 
 ## Basic features
 
-The first set of features were created to let users preview available corpora and engines and use them to transalte texts and documents, inspect how translation is done, compare engines and evaluate machine translation output.
+The first set of features were created to let users preview available corpora and engines and use them to translate texts and documents, inspect how translation is done, compare engines and evaluate machine translation output.
 
 ### Data
 
@@ -31,7 +31,9 @@ Previewing, downloading and grabbing corpora is possible as part the basic optio
 
 <img alt="ProMut Data preview" src="https://github.com/Prompsit/ProMut/raw/master/wiki/corpus_preview.png" width=600 />
 
-We will see later that, as part of advanced features, uploading corpora is enabled for Experts and Admins profiles. After uploading a corpus, if decided by the user, it can be shared so that all profiles will be able to see it in the Public corpora section.
+We will see later that, as part of advanced features, uploading corpora is enabled for Experts, Researchers and Admins profiles. After uploading a corpus, if decided by the user, it can be shared so that all profiles will be able to see it in the Public corpora section.
+
+Additionally, all users except Beginners will be able to download parallel corpora directly from the OPUS API, by selecting a language pair and browsing the available datasets from OPUS. The downloaded datasets will be linked to the user who downloaded them, will be shuffled to a maximum of 2.5 million parallel sentences, and will be automatically shared for all other users to grab. In order to be storage efficient, a dataset will not be downloadable again unless it is deleted by the user or an Admin.
 
 ### Engines
 
@@ -39,7 +41,7 @@ As well as for Data, there is a library of Engines in ProMut, that is, already a
 
 <img alt="ProMut Engines section" src="https://github.com/Prompsit/ProMut/raw/master/wiki/engines.png" width=600 />
 
-Of special interest are also the actions allowed: seeing the full training log of an engine, downloading the model, downloading the corpora it was trained with, grab or remove the corpora. The training log will keep users busy and excited about the engine details! As Begginers is only seeing, Experts and Admins will be able to Resume the training of an engine.
+Of special interest are also the actions allowed: seeing the full training log of an engine, downloading the model, downloading the corpora it was trained with, grab or remove the engine. The training log will keep users busy and excited about the engine details! Begginers ware only allowed to inspect the training log, Experts, Researchers and Admins will be able to Resume the training of an engine.
 
 ### Translate
 
